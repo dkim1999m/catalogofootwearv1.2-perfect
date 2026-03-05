@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18271b"/>
+      <stop offset="100%" stop-color="#49694a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="32%" r="45%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1200" cy="210" r="320" fill="#ece95b" opacity=".14" filter="url(#blur)"/>
+  <circle cx="1260" cy="700" r="260" fill="#ffffff" opacity=".08" filter="url(#blur)"/>
+  <rect x="690" y="110" rx="42" ry="42" width="760" height="680" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".10"/>
+  <text x="95" y="165" fill="#ffffff" font-size="96" font-family="Arial, Helvetica, sans-serif" font-weight="900">Catálogo</text>
+  <text x="95" y="265" fill="#ffffff" font-size="96" font-family="Arial, Helvetica, sans-serif" font-weight="900">Merrel</text>
+  <text x="98" y="332" fill="#ffffff" fill-opacity=".86" font-size="28" font-family="Arial, Helvetica, sans-serif" font-weight="700">Hecho para aventura diaria</text>
+  <text x="98" y="374" fill="#ffffff" fill-opacity=".64" font-size="24" font-family="Arial, Helvetica, sans-serif">Visual consistente en todos los dispositivos</text>
+  <circle cx="930" cy="330" r="134" fill="#f6f7f8" opacity=".96"/>
+  <rect x="1130" y="286" rx="24" ry="24" width="320" height="128" fill="#f6f7f8" opacity=".96"/>
+  <text x="782" y="640" fill="#0f172a" font-size="70" font-family="Arial, Helvetica, sans-serif" font-weight="900">Poster del catálogo</text>
+  <text x="782" y="700" fill="#ffffff" fill-opacity=".62" font-size="28" font-family="Arial, Helvetica, sans-serif">Vista lista para móvil, tablet y PC</text>
+  <rect x="780" y="180" rx="18" ry="18" width="220" height="300" fill="#ffffff" fill-opacity=".18" stroke="#ffffff" stroke-opacity=".18"/>
+  <path d="M860 318c28-70 96-114 160-92 30 10 53 33 64 63 26 72-16 156-94 190-45 20-97 22-130 8-16-7-22-20-20-36 2-20 15-35 33-49l31-23c10-7 16-18 17-31 1-13-2-25-10-34-18-22-42-21-51 4Z" fill="#ece95b" opacity=".92"/>
+  <path d="M981 509c45 7 91-7 127-36 51-42 66-107 40-160-11-23-30-40-53-50 33 47 24 111-25 154-25 22-56 38-89 45Z" fill="#ffffff" opacity=".24"/>
+</svg>

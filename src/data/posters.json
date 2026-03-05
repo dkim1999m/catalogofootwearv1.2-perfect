@@ -1,0 +1,94 @@
+{
+  "All": [
+    {
+      "src": "assets/images/posters/general/poster-1-mobile.jpg",
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    },
+    {
+      "src": "assets/images/posters/general/poster-3-mobile.jpg",
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    },
+    {
+      "src": "assets/images/posters/general/poster-2-mobile.jpg",
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    }
+  ],
+  "Caterpillar": [
+    {
+      "src": "assets/images/posters/caterpillar/poster-1-mobile.jpg",
+      "fit": "contain",
+      "x": 50,
+      "y": 52,
+      "bg": "transparent"
+    },
+    {
+      "src": "assets/images/posters/caterpillar/poster-3-mobile.jpg",
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    },
+    {
+      "src": "assets/images/posters/caterpillar/poster-2-mobile.jpg",
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    }
+  ],
+  "Columbia": [
+    {
+      "src": "assets/images/posters/columbia/poster-1.svg",
+      "fit": "cover",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    },
+    {
+      "src": "assets/images/posters/columbia/poster-2.svg",
+      "fit": "cover",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    },
+    {
+      "src": "assets/images/posters/columbia/poster-3.svg",
+      "fit": "cover",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    }
+  ],
+  "Merrel": [
+    {
+      "src": "assets/images/posters/merrel/poster-1.svg",
+      "fit": "cover",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    },
+    {
+      "src": "assets/images/posters/merrel/poster-2.svg",
+      "fit": "cover",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    },
+    {
+      "src": "assets/images/posters/merrel/poster-3.svg",
+      "fit": "cover",
+      "x": 50,
+      "y": 50,
+      "bg": "transparent"
+    }
+  ]
+}
